@@ -1,0 +1,28 @@
+[project]
+name = "myelom-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Noemi", email = "delongovan@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "docling>=2.126.0",
+    "docling-core[chunking]>=2.95.0",
+    "google-genai>=2.23.0",
+    "langgraph>=1.2.11",
+    "numpy>=2.0",
+    "python-dotenv>=1.2.3",
+    "qdrant-client>=1.19.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=6.0.1",
+    "streamlit>=1.64.0",
+]
+
+[project.scripts]
+myelom-rag = "myelom_rag.convert:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"

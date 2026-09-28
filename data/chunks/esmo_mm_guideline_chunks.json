@@ -1,0 +1,1130 @@
+[
+  {
+    "id": "esmo_mm_guideline_0000",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nMultiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up y\nM. A. Dimopoulos 1 , P. Moreau 2 , E. Terpos 1 , M. V. Mateos 3 , S. Zweegman 4 , G. Cook 5 , M. Delforge 6 , R. Hájek 7 , F. Schjesvold 8,9 , M. Cavo 10 , H. Goldschmidt 11 , T. Facon 12 , H. Einsele 13 , M. Boccadoro 14 , J. San-Miguel 15 , P. Sonneveld 16 & U. Mey 17 , on behalf of the EHA Guidelines Committee * and ESMO Guidelines Committee *",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up y"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0001",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nMultiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up y\n1 Department of Clinical Therapeutics, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece; 2 Department of Hematology, University Hospital Hôtel-Dieu, Nantes, France; 3 University Hospital of Salamanca, IBSAL, Cancer Research Center, Salamanca, Spain; 4 Department of Hematology, Amsterdam UMC, Vrije Universiteit Amsterdam, Cancer Center Amsterdam, Amsterdam, Netherlands; 5 Leeds Cancer Centre and University of Leeds, Leeds, UK; 6 Department of Hematology, University Hospital Leuven, Leuven, Belgium; 7 Faculty of Medicine, University Hospital Ostrava, Ostrava, Czech Republic; 8 Oslo Myeloma Center, Oslo University Hospital, Oslo; 9 KG Jebsen Center for B Cell Malignancies, University of Oslo, Oslo, Norway; 10 Seràgnoli Institute of Hematology, Bologna University School of Medicine, Bologna, Italy; 11 University Hospital Heidelberg, Internal Medicine V and National Center for Tumor Diseases (NCT), Heidelberg, Germany; 12 Hôpital Claude Huriez, Lille University Hospital, Lille, France;",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up y"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0002",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nMultiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up y\n13 Department of Internal Medicine II, University Hospital Wurzburg, Wurzburg, Germany; 14 Division of Hematology, University of Torino, AOU Città della Salute e della Scienza di Torino, Torino, Italy; 15 Clinica Universidad de Navarra, CIMA, IDISNA, CIBERONC, Pamplona, Spain; 16 Erasmus Medical Center Cancer Institute, Rotterdam, Netherlands; 17 Department of Oncology and Hematology, Kantonsspital Graubünden, Chur, Switzerland\nAvailable online 3 February 2021\nKey words: multiple myeloma, clinical practice guidelines, diagnosis, treatment, follow-up, prognosis",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up y"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0003",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nINCIDENCE AND EPIDEMIOLOGY\nMultiple myeloma (MM) is a plasma cell neoplasm that accounts for 1%-1.8% of all cancers and is the second most common haematological malignancy with an estimated incidence in Europe of 4.5-6.0/100 000/year. Despite the significant improvement in patients ' survival over the past 20 years, only 10%-15% of patients achieve or exceed expected survival compared with the matched general population. 1",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "INCIDENCE AND EPIDEMIOLOGY"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0004",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nDIAGNOSIS AND STAGING\nIn 2017, ESMO published clinical practice guidelines for the diagnosis, staging and definitions of progressive disease, relapse and refractoriness to therapy, which have not changed and are summarised in Supplementary Tables S1-S3, available at https://doi.org/10.1016/j.annonc.2020.11.014. 2\nThe recommendations for the tests that are required for the diagnosis, determination of prognosis and follow-up of MM are described in Table 1.\n* Correspondence to: EHA Executive Of fi ce/EHA Guidelines Committee - Koninginnegracht 12b, 2514 AA The Hague, Netherlands\nE-mail: guidelines@ehaweb.org (EHA Guidelines Committee).\n*ESMO Guidelines Committee, ESMO Head Of fi ce, Via Ginevra 4, 6900 Lugano, Switzerland\nE-mail: clinicalguidelines@esmo.org (ESMO Guidelines Committee).",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "DIAGNOSIS AND STAGING"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0005",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nDIAGNOSIS AND STAGING\ny These Guidelines were developed by the European Hematology Association (EHA) and European Society for Medical Oncology (ESMO). The two societies nominated authors to write the guidelines as well as reviewers to comment on them. These guidelines were approved by the EHA Board and the ESMO Guidelines Committee in November 2020.\n0923-7534/© 2021 The Author(s). published by Elsevier Ltd on behalf of European Society for Medical Oncology and published by Wolters Kluwer Health Inc. on behalf of European Hematology Association. All rights reserved.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "DIAGNOSIS AND STAGING"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0006",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nResponse criteria to anti-myeloma therapy\nOne of the most significant improvements in the response criteria is the introduction of minimal residual disease (MRD) both in the bone marrow (BM) [using either next-generation sequencing or next-generation flow cytometry (NGF)] and outside the BM [using positron emission tomography-computed tomography (PET-CT); imaging MRD]. 3 MRD negativity in the BM in patients who have achieved conventional complete response (CR) consistently correlates with prolonged progression-free survival (PFS) and overall survival (OS) in both newly diagnosed MM (NDMM) and relapsed/refractory MM (RRMM) patients. 4,5",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Response criteria to anti-myeloma therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0007",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nResponse criteria to anti-myeloma therapy\nMRD negativity in the BM, defined as the absence of tumour plasma cells within 1 000 000 BM cells ( < 10 \u0000 6 ) shows the best results for the prediction of both PFS and OS compared with higher cut-off values (i.e. 10 \u0000 5 ). 4 Outside the BM, PET-CT is able to recognise hypermetabolic areas in approximately 15%-20% of patients with MRD negativity in the BM and is considered the best method for imaging MRD to date. 6\nMRD has been found to be a surrogate endpoint for PFS in patients receiving first-line treatment. 7 Therefore, MRD may be used as an endpoint to accelerate drug development. The use of MRD to drive treatment decisions is under investigation, e.g. whether maintenance/continuous therapy in MRD-negative patients can be stopped or whether treatment needs to be changed in MRD-positive patients, especially in high-risk MM. The results of several phase III trials in the field will clarify the role of MRD in making decisions about therapy in MM.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Response criteria to anti-myeloma therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0008",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nResponse criteria to anti-myeloma therapy\n\nBlood, Tool = Recommendations on examinations Blood count and blood smear. Blood, Diagnosis = at diagnosis, response Obligatory. Blood, At response = assessment, during follow-up Obligatory. Blood, At follow-up = and at relapse of MM Obligatory. Blood, At relapse = Obligatory. Blood, Tool = Serum electrophoresis and IF. Blood, Diagnosis = Obligatory. Blood, At response = Obligatory (IF for CR confirmation). Blood, At follow-up = Obligatory (IF for CR patients). Blood, At relapse = Obligatory. Blood, Tool = Serum-free light chain. Blood, Diagnosis = Obligatory. Blood, At response = Obligatory to confirm sCR. Blood, At follow-up = Obligatory. Blood, At relapse = Obligatory. Blood, Tool = Serum immunoglobulin levels. Blood, Diagnosis = Obligatory. Blood, At response = Obligatory. Blood, At follow-up = Obligatory. Blood, At relapse = Obligatory. Blood, Tool = Renal and liver function tests. Blood, Diagnosis = Obligatory. Blood, At response = Obligatory. Blood, At follow-up = Obligatory. Blood, At relapse = Obligatory. Blood, Tool = Calcium. Blood,",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Response criteria to anti-myeloma therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0009",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nResponse criteria to anti-myeloma therapy\n\n Diagnosis = Obligatory. Blood, At response = Obligatory. Blood, At follow-up = Obligatory. Blood, At relapse = Obligatory. Blood, Tool = Lactate dehydrogenase. Blood, Diagnosis = Obligatory. Blood, At response = Obligatory. Blood, At follow-up = Obligatory. Blood, At relapse = Obligatory. Blood, Tool = Albumin, b 2m. Blood, Diagnosis = Obligatory. Blood, At response = Not required. Blood, At follow-up = Optional. Blood, At relapse = Obligatory. Urine Bone marrow, Tool = Flow cytometry Urine sample from 24 h urine collection to check for proteinuria and light-chain proteinuria. Urine Bone marrow, Diagnosis = Optional Obligatory. Urine Bone marrow, At response = Not required Obligatory. Urine Bone marrow, At follow-up = Not required Obligatory. Urine Bone marrow, At relapse = Optional Obligatory Obligatory. Urine Bone marrow, Tool = Urine electrophoresis and IF electrophoresis BM cytology and biopsy. Urine Bone marrow, Diagnosis = Obligatory. Urine Bone marrow, At response = Obligatory (IF for CR confirmation). Urine Bone marrow, At follow-up = Obligatory (IF for CR patients). Urine",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Response criteria to anti-myeloma therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0010",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nResponse criteria to anti-myeloma therapy\n\n Bone marrow, At relapse = . , Tool = to confirm plasmacytosis and monoclonality NGF or NGS to detect clonal plasma cells Cytogenetics: karyotype and FISH for detection of del17p, t(4;14), t(14;16), ampl. , Diagnosis = Obligatory Obligatory Obligatory. , At response = Obligatory to confirm CR or for non-secretory MM Obligatory to confirm MRD negativity in CR or sCR patients Not required. , At follow-up = Not required Every 12 months in CR and/or MRD-negative patients a Not required. , At relapse = Optional (obligatory for non-secretory disease) Optional Obligatory for del17p, ampl 1q/ gain 1q and t(11;14). , Tool = 1q/ gain 1q, t(11;14) Advanced techniques: GEP, NGS WBLD-CT PET-CT. , Diagnosis = For clinical trials use only Obligatory Optional (it may be carried out instead of WBLD-CT if available). , At response = For clinical trials use only Not required Obligatory to confirm imaging MRD Not required. , At follow-up =",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Response criteria to anti-myeloma therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0011",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nResponse criteria to anti-myeloma therapy\n For clinical trials use only When symptomatic (or CT of the symptomatic area) Every 12 months in bone marrow MRD-negative patients b. , At relapse = For clinical trials use only Obligatory Optional. , Tool = Whole-body MRI. , Diagnosis = Obligatory in WBLD-CT-negative cases and if PET-CT is not carried out. , At response = . , At follow-up = When symptomatic. , At relapse = Optional",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Response criteria to anti-myeloma therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0012",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nResponse criteria to anti-myeloma therapy\nASCT, autologous stem cell transplantation; b 2m, beta-2 microglobulin; BM, bone marrow; CR, complete response; CT, computed tomography; FISH, fl uorescent in situ hybridisation; GEP, gene expression pro fi ling; IF, immuno fi xation; IMWG, International Myeloma Working Group; MM, multiple myeloma; MRD, minimal residual disease; MRI, magnetic resonance imaging; NGF, next-generation fl ow cytometry; NGS, next-generation sequencing; PET, positron emission tomography; PFS, progression-free survival; sCR, stringent complete response; WBLD-CT, whole-body low-dose computed tomography.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Response criteria to anti-myeloma therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0013",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nResponse criteria to anti-myeloma therapy\na Sustained MRD negativity is supported by IMWG guidelines, 3 although it is not fully reimbursed in several countries. In a recent ' Real-World ' study, MRD assessments were carried out in 139 patients before starting lenalidomide maintenance after ASCT and/or at the achievement of CR, while additional assessments were subsequently carried out on an annual basis until sustained MRD negativity was con fi rmed. In total, 34.3% of patients who were MRD-positive after induction treatment achieved MRD-negative status during maintenance and ultimately had improved PFS. Sequential MRD assessments identi fi ed patients with progressively decreasing MRD levels who also had better PFS outcomes, compared with patients not showing a decreasing pattern of MRD. 90\nb Recommended based on panel consensus in order to con fi rm extramedullary MRD negativity in patients who are MRD-negative in the bone marrow.\nAdapted with permission from Caers et al. 85",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Response criteria to anti-myeloma therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0014",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nSmouldering MM\nPatients with standard- or intermediate-risk smouldering MM (SMM; see Supplementary Table S4, available at https://doi. org/10.1016/j.annonc.2020.11.014) do not need immediate therapy. Myeloma treatment should be initiated according to the International Myeloma Working Group (IMWG) recommendations. 8 Regarding high-risk SMM, which is recently defined by the ' 20-20-20 ' rule (Supplementary Table S4, available at https://doi.org/10.1016/j.annonc.2020.11.014), 9 two randomised, phase III studies have shown that lenalidomide plays a significant role in prolonging PFS. In the first study, 119 patients with high-risk SMM (before the introduction of the new criteria for the definition of myeloma) 8 were randomly assigned either to receive treatment with the combination of lenalidomide plus dexamethasone (Rd) for 9 cycles followed by lenalidomide maintenance or to observation.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Smouldering MM"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0015",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nSmouldering MM\nAt a median follow-up of 75 months, Rd improved both PFS [median PFS (mPFS) not reached versus",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Smouldering MM"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0016",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nM. A. Dimopoulos et al.\n23 months; P < 0.0001] and OS compared with observation [hazard ratio (HR) 0.43; P ¼ 0.024]. 10,11 However, this study was conducted several years ago and enrolled a number of patients who are considered as having MM according to the revised definition. In the second study, 12 182 patients with intermediateor high-risk SMM were randomly assigned either to receive lenalidomide monotherapy or to observation. At a median follow-up of 35 months, PFS was longer with lenalidomide (HR 0.28; P ¼ 0.002); this result was driven mainly by the high-risk SMM group. 12 This study has not reported OS advantage for the lenalidomide arm to date. Several phase II studies using daratumumab (Dara) monotherapy, 13 isatuximab (Isa) monotherapy or other Rd-based regimens [with elotuzumab (EloRd), or with ixazomib] have shown encouraging results.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "M. A. Dimopoulos et al."
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0017",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nM. A. Dimopoulos et al.\nAll the above data suggest that high-risk SMM patients should be encouraged to participate in randomised phase III trials to reveal the best treatment that offers OS advantage. To date, no treatment has been approved for SMM.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "M. A. Dimopoulos et al."
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0018",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nNewly diagnosed patients who are eligible for high-dose therapy and autologous transplantation\nFor fit NDMM patients, aged < 70 years, without comorbidities, induction followed by high-dose therapy (HDT) with autologous stem cell transplantation (ASCT) and lenalidomide maintenance is the recommended treatment. Two recent phase III trials comparing the use or not of upfront ASCT, after triplet novel agent-based induction, showed that PFS was improved in the upfront ASCT arm. 14-16 The first study was conducted by the French Myeloma Study Group and included 700 patients who were randomised to receive induction therapy with 3 cycles of bortezomib, lenalidomide and dexamethasone (VRd) and then consolidation therapy with either 5 additional cycles of VRd or high-dose melphalan (HDM) plus ASCT followed by 2 additional cycles of VRd. Patients in both groups received maintenance therapy with lenalidomide for 1 year.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Newly diagnosed patients who are eligible for high-dose therapy and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0019",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nNewly diagnosed patients who are eligible for high-dose therapy and autologous transplantation\nAfter a median followup of 44 months in the VRd-alone group and 43 months in the ASCT group, the mPFS was longer in the ASCT group (50 versus 36 months; P < 0.001). This benefit was observed across all patient subgroups, including advanced Revised International Staging System (R-ISS) and high-risk cytogenetics. OS at 4 years was not different between the ASCT and the non-ASCT groups. 15",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Newly diagnosed patients who are eligible for high-dose therapy and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0020",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nNewly diagnosed patients who are eligible for high-dose therapy and autologous transplantation\nThe second study was conducted by the European Myeloma Network (EMN) d EMN02/HO95 trial d and included 1503 patients who received an induction therapy with 3-4 cycles of bortezomib, cyclophosphamide and dexamethasone (VCD) followed by the first randomisation between bortezomib, melphalan and prednisone (VMP) versus ASCT. A second randomisation to consolidation therapy (2 cycles of VRd) versus no consolidation was carried out after intensification therapy, to be followed by lenalidomide maintenance until progression or toxicity in both arms. With a median follow-up from the first randomisation of 60.3 months, the mPFS was improved with ASCT compared with VMP (56.7 versus 41.9 months; P ¼ 0.0001). 16",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Newly diagnosed patients who are eligible for high-dose therapy and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0021",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nNewly diagnosed patients who are eligible for high-dose therapy and autologous transplantation\nInduction regimen. A three-drug combination, including at least bortezomib and dexamethasone, has been the standard of care. 2,17 Bortezomib, thalidomide, dexamethasone (VTD) induction showed better response rates over VCD at the expense of a higher rate of peripheral neuropathy. 18 VCD and bortezomib, doxorubicin and dexamethasone (PAd) were equally effective in terms of response but VCD was less toxic. 19 In single-arm studies, VRd produced high very good partial response (VGPR), CR and MRD negativity rates, as well as prolonged PFS. 4,15,20-22 However, there is no direct comparison between VTD with VRd induction before ASCT. There is only an integrated analysis of three randomised trials, presented in abstract form, which showed that VRd produces higher VGPR and MRD negativity rates compared with VTD. 23",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Newly diagnosed patients who are eligible for high-dose therapy and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0022",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nNewly diagnosed patients who are eligible for high-dose therapy and autologous transplantation\nThe introduction of monoclonal antibodies (mAbs), and especially of Dara, in the front-line setting has changed the treatment landscape in MM. In the phase III CASSIOPEIA trial, 4 cycles of induction with VTD ( n ¼ 542) were compared with 4 cycles of VTD plus Dara (DaraVTD) ( n ¼ 543); patients then received a single ASCT followed by consolidation and maintenance. 24 PFS at 18 months showed the superiority of DaraVTD over VTD (93% versus 85%, P < 0.0001). 25 The combination of Dara with VRd (DaraVRd) had better results. In the randomised phase II GRIFFIN study, 207 patients were randomly assigned to receive VRd \u0006 Dara induction (4 cycles), ASCT, VRd \u0006 Dara consolidation (2 cycles) and lenalidomide \u0006 Dara maintenance (26 cycles). The 24-month PFS rates were 95.8% for DaraVRd and 89.8% for VRd. 21",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Newly diagnosed patients who are eligible for high-dose therapy and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0023",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nNewly diagnosed patients who are eligible for high-dose therapy and autologous transplantation\nThe substitution of bortezomib with the secondgeneration proteasome inhibitor (PI) carfilzomib (K) resulted in high sustained MRD negativity rate in carfilzomib, lenalidomide and dexamethasone (KRd) compared with VRd, especially in patients with advanced R-ISS. 26 There is no direct comparison between VRd and KRd in NDMM patients who are eligible for ASCT; however, in the ENDURANCE trial (see Elderly patients ' section), which included < 30% of patients who received an ASCT, there was no PFS difference between the two regimens.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Newly diagnosed patients who are eligible for high-dose therapy and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0024",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nNewly diagnosed patients who are eligible for high-dose therapy and autologous transplantation\nBased on the above data, VRd is likely to offer the best risk-benefit profile to date among triplet combinations [II, B]. The four-drug combination DaraVTD is more efficacious than VTD [I, A] but comparisons are lacking versus DaraVRd or VRd [these regimens have not been approved by the European Medicines Agency (EMA)]. The EMA approval of DaraVTD makes it a new standard of care for induction before ASCT. Novel studies that are ongoing compare DaraVRd versus VRd, DaraVCD versus VTD, or combinations with novel mAbs such as IsaVRd, IsaKRd or EloVRd will reveal the best induction regimen in the future.\nConditioning regimen before ASCT. HDM (200 mg/m 2 ) remains the standard conditioning regimen before ASCT for NDMM patients. The addition of busulfan to melphalan has not shown OS benefit over HDM. 27,28 The addition of bortezomib to HDM did not improve the efficacy of the conditioning regimen and had higher toxicity. 29",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Newly diagnosed patients who are eligible for high-dose therapy and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0025",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\nConsolidation therapy. The EMN02/HO95 study showed that at a median follow-up of 42 months, consolidation therapy with 2 cycles of VRd improved mPFS compared with no consolidation (58.9 versus 45.5 months; P ¼ 0.014). 16 It must be noted that induction treatment in this study included 4 cycles of VCD and not VRd or DaraVTD.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0026",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\nThe use of a second planned ASCT as consolidation has also been tested in clinical trials. In the EMN02/HO95 study, in centres with a policy of double ASCT, patients were assigned to receive VMP, single ASCT (ASCT-1) or two planned ASCTs (administered 2-3 months apart; ASCT-2) to prospectively compare ASCT-1 with ASCT-2. Patients who received ASCT-2 had a prolonged PFS compared with those who received ASCT-1: the 3-year PFS probability was 53.5% for ASCT-2 versus 44.9% for ASCT-1 group ( P ¼ 0.036), which represented a 26% reduced risk of progression or death in the ASCT-2 group. Importantly, ASCT-2 significantly improved the outcome of patients with high-risk cytogenetics (mPFS: 46 and 26.7 months for ASCT-2 and ASCT-1, respectively; HR 0.59; P ¼ 0.062).",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0027",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\n14 In the same study, OS from the first randomisation was significantly prolonged with ASCT-2 compared with ASCT-1 (3-year rate: 89% versus 82%; HR 0.52; P ¼ 0.011); this benefit was also reported in patients with R-ISS II þ III (HR 0.48; P ¼ 0.013) and with high-risk cytogenetics (HR 0.52; P ¼ 0.042). 14\nFinally, a study which compared tandem ASCTs with ASCT-1 followed by allogeneic SCT (allo-SCT) has recently reported the 10-year median follow-up results. In both standard-risk ( n ¼ 625) and high-risk patients ( n ¼ 85), there was no PFS or OS difference. 32",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0028",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\nThe phase III StaMINA study randomised 758 patients who received induction therapy for up to 12 cycles, followed by one ASCT versus tandem ASCT versus ASCT-1 followed by 4 subsequent cycles of VRd; all treatment groups received lenalidomide maintenance until disease progression. 30 The 6-year PFS in high-risk patients was 43.6% and 26% for tandem ASCT and ASCT-1, respectively ( P ¼ 0.03). 31",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0029",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\nMaintenance therapy. Treatment with lenalidomide maintenance after ASCT offers PFS and OS benefits over placebo as reported in two large randomised trials. 33,34 A metaanalysis including more than 1200 patients, with a median follow-up of 79.5 months, showed that lenalidomide maintenance offers more than 2 years of PFS benefit (52.8 versus 23.5 months) and 2.5 years of OS benefit over placebo. In this study, there was no benefit in patients with ISS-III disease or high-risk cytogenetics. 35 However, the Medical Research Council (MRC) myeloma-XI trial, in which 1137 patients were assigned to lenalidomide maintenance and 834 patients to observation, showed that, in high-risk patients, the 3-year OS was 75% in the lenalidomide group compared with 64% in the observation group, and in ultra-high-risk patients it was 63% versus 43.5%, respectively.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0030",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\n36 These results should be taken with caution as the study was not powered to show differences in the two subpopulations and all patients who entered the maintenance phase were immunomodulatory drug (IMiD)-exposed and -sensitive. Furthermore the definition of high-risk patients was different in the meta-analysis and in the MRC-XI trial; in the meta-analysis, high-risk cytogenetics included only t(4;14) and del17p patients while in the MRC-XI trial patients were classified into three cytogenetic risk groups: standard risk (no adverse cytogenetic abnormalities), high risk (one adverse cytogenetic abnormality) or ultra-high risk (two or more adverse cytogenetic abnormalities) [adverse cytogenetic abnormalities were defined as gain(1q), t(4;14), t(14;16), t(14;20), or del(17p)]. 35,36 The EMA has approved lenalidomide for maintenance therapy post-ASCT for all MM patients until progression.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0031",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\nBortezomib maintenance showed PFS benefit compared with thalidomide maintenance in a randomised study, but the induction treatment was not the same between the two treatment groups [PAd versus vincristine, doxorubicin and dexamethasone (VAD), respectively]. 37 A recent doubleblind, placebo-controlled, phase III trial (TOURMALINEMM3) compared the oral PI ixazomib with placebo in 656 patients who received induction therapy plus HDM þ ASCT. There was a 28% reduction in the risk of progression or death with ixazomib (mPFS: 26.5 versus 21.3 months, respectively; P ¼ 0.0023). In the high-risk population, ixazomib also offered similar PFS advantage over placebo (HR 0.62, 95% CI 0.38-1.02). 38 Bortezomib and ixazomib have not yet been approved by the EMA for maintenance after ASCT.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0032",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nElderly patients or patients with NDMM who are ' not ' eligible to receive HDT and autologous transplantation\nBefore 2019, VMP and Rd were the standards of care for NDMM patients who were not eligible for an ASCT in Europe. 39,40 A phase III trial comparing VRd with Rd in 525 NDMM patients (43% were younger than 65 years of age) was recently updated and showed the superiority of VRd regarding PFS (mPFS: 41 versus 29 months; P ¼ 0.003) and OS [median OS (mOS) not reached versus 69 months; P ¼ 0.0114]. 41 Based on these results, the EMA approved VRd in April 2019 for use in NDMM patients who are not eligible for ASCT. The substitution of bortezomib with K in the Rd combination seems not to offer better results. The ENDURANCE trial, which compared KRd versus VRd in NDMM patients without an immediate intent for ASCT, failed to show superiority of KRd regarding PFS in the study population ( n ¼ 1087), which included a low number of patients with high-risk cytogenetics. 42",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Elderly patients or patients with NDMM who are ' not ' eligible to receive HDT and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0033",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nElderly patients or patients with NDMM who are ' not ' eligible to receive HDT and autologous transplantation\nThe addition of Dara to VMP and Rd has created two new standards of care. DaraVMP and DaraRd were approved by the EMA in October 2019, based on the results of two large phase III studies. In the ALCYONE study, 706 patients with NDMM who were ineligible for ASCT were randomised to receive 9 cycles of VMP either alone or with Dara (DaraVMP); then Dara was given until disease progression. 43 At a median follow-up of 40 months, the mPFS was 36.4 versus 19.3 months for the DaraVMP and VMP arms, respectively, while the 36-month rate of OS was 78% and 68% for the two groups (HR 0.60; P ¼ 0.0003).",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Elderly patients or patients with NDMM who are ' not ' eligible to receive HDT and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0034",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nElderly patients or patients with NDMM who are ' not ' eligible to receive HDT and autologous transplantation\n44 In the ASCT, autologous stem cell transplantation; DaraRd, daratumumab/lenalidomide/dexamethasone; DaraVMP, daratumumab/bortezomib/melphalan/prednisone; DaraVTD, daratumumab/bortezomib/thalidomide/dexamethasone; MM, multiple myeloma; Rd, lenalidomide/dexamethasone; VCD, bortezomib/cyclophosphamide/ dexamethasone; VMP, bortezomib/melphalan/prednisone; VRd, bortezomib/lenalidomide/dexamethasone; VTD, bortezomib/thalidomide/dexamethasone.\nFigure 1. Recommendations for MM front-line therapy.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Elderly patients or patients with NDMM who are ' not ' eligible to receive HDT and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0035",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nElderly patients or patients with NDMM who are ' not ' eligible to receive HDT and autologous transplantation\nMAIA study, 737 NDMM patients who were ineligible for ASCT were randomised to receive either DaraRd or Rd until disease progression. At a median follow-up of 28 months, the estimated PFS at 30 months was 70.6% in the DaraRd group and 55.6% in the Rd group (HR 0.56; P < 0.001). 45\nOther approved regimens in this setting include bendamustine plus prednisone 46 and melphalan, prednisone and lenalidomide (MPR), 47 but they are not routinely used and cannot be considered as standards of care.\nIt is important to realise that one-third of patients are older than 75 years at diagnosis and at least 30% are frail. Please refer to Management of frail elderly patients in the Supplementary Material, available at https://doi.org/10. 1016/j.annonc.2020.11.014, for consensus panel recommendations for the management of these patients.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Elderly patients or patients with NDMM who are ' not ' eligible to receive HDT and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0036",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nElderly patients or patients with NDMM who are ' not ' eligible to receive HDT and autologous transplantation\nAlthough maintenance is not standard for patients who are not eligible for ASCT (almost all approved regimens are used continuously until progression or unacceptable toxicity), ixazomib maintenance was tested in a phase III study which included 706 patients who received 6-12 months of standard induction before being randomised to receive either ixazomib or placebo. Ixazomib maintenance offered a PFS benefit over placebo (17.4 versus 9.4 months, HR 0.65, P ¼ 0.00003). 48 Figure 1 depicts the first-line options for the treatment of NDMM patients.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Elderly patients or patients with NDMM who are ' not ' eligible to receive HDT and autologous transplantation"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0037",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nRecommendations\n- \u000f ' Watch-and-wait ' remains the recommended approach for SMM [II, B]. High-risk patients are encouraged to participate in randomised phase III studies that are powered for OS advantage of the experimental treatment modality.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Recommendations"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0038",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\n- \u000f For patients < 70 years without comorbidities, induction therapy followed by HDM and ASCT is the recommended treatment [I, A].\n- \u000f Regarding induction therapy pre-ASCT, VRd is likely to offer the best risk-benefit profile to date among triplets based on bortezomib [II, B]; however, VRd lacks direct comparisons with VTD or DaraVTD and is not licensed by the EMA. The four-drug combination DaraVTD is more efficacious than VTD [I, A] and is the new standard of care. If this is not available, VTD [I, A] or VCD [II, B] may be used. DaraVRd and IsaVRd are under clinical investigation and may be standards of care in the near future. Induction with 4-6 cycles is the recommended approach.\n- \u000f HDM (200 mg/m 2 ) is the standard conditioning regimen before ASCT [I, A].",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0039",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\n- \u000f Consolidation therapy post-ASCT has not been established to date as standard therapy; 2 cycles of VRd consolidation has to be considered in patients who receive VCD induction [II, B], while a tandem ASCT is recommended for patients with genetically defined high-risk disease [II, B] or in all patients who received VCD induction [II, B]. Allo-SCT following ASCT does not offer OS benefit even in high-risk disease compared with tandem ASCT.\n- \u000f Maintenance with lenalidomide is considered the standard of care for all MM patients post-ASCT [I, A]; bortezomib may be considered for patients with high-risk disease [II, B]. Ixazomib maintenance offers PFS benefit over placebo [I, A], but has not been approved by the EMA or the US Food and Drug Administration (FDA).",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0040",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\n- \u000f For patients who are not eligible for ASCT, there are three new standards of care: VRd, DaraVMP and DaraRd [I, A]. When DaraRd and DaraVMP are not available, VRd is the preferred option in fit patients; Rd and VMP may be considered for patients who cannot receive the previous regimens [I, A].",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0041",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received one prior line of therapy\nSalvage ASCT may be an option for patients who have received front-line induction with bortezomib-based triplet combination followed by an ASCT. Two prospective studies of salvage ASCT have been published so far. The first included a bortezomib-based re-induction and a randomisation between salvage ASCT or cyclophosphamide, which is suboptimal for relapsed patients. Salvage ASCT significantly extended mPFS (19 versus 11 months; P < 0.001) and OS (67 versus 52 months; P ¼ 0.0169). 49 The second included patients with first to third relapse who were randomised to a transplant arm ( n ¼ 139) consisting of 3 Rd re-induction cycles, ASCT and lenalidomide maintenance (10 mg/day) or to a control arm ( n ¼ 138) of continuous Rd. Although there was no difference regarding PFS and OS between the two arms, almost 30% of the patients in the transplant arm did not receive the assigned ASCT mainly due to early disease progression.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received one prior line of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0042",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received one prior line of therapy\nMultivariate landmark analyses from the time of ASCT showed superior PFS and OS ( P ¼ 0.0087 and P ¼ 0.0057 respectively) in patients who received ASCT. 50 The American and European Associations for Bone and Marrow Transplantation have reported that HDT and ASCT should be considered appropriate treatment of any patient relapsing after primary therapy that includes an ASCT with initial remission duration of > 18 months. 51 However, this recommendation was made before the broad use of lenalidomide as maintenance therapy postASCT. Although there is no evidence for the role of salvage ASCT in patients who received lenalidomide maintenance, the panel suggests that second-line ASCT is a logical approach for patients who relapse after primary therapy that includes an ASCT followed by lenalidomide maintenance and had an initial remission duration of \u0015 36 months. The use of re-induction is a matter of debate as there is no prospective study on this issue. Retrospective studies suggest that the use of re-induction does not offer survival benefit in salvage ASCT. 52",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received one prior line of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0043",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received one prior line of therapy\nIn patients in whom a salvage ASCT is not considered, the second-line therapy should include an Rd-based regimen, i.e. KRd, DaraRd, ixazomib/lenalidomide/dexamethasone (IRd) or EloRd for patients who received a bortezomibbased therapy upfront without lenalidomide or Dara (i.e. VCD, VTD, VMP); all these combinations were found to be superior to Rd, in terms of PFS, in pivotal phase III studies. 53-56 Based on both HR and absolute values of mPFS, DaraRd provides the longest PFS for patients with RRMM who have received 1-3 prior lines of therapy and have a standard-risk cytogenetic profile. KRd and EloRd have also shown OS benefit over Rd: mOS 48.3 versus 40.4 months for KRd versus Rd (HR 0.79; P ¼ 0.0045), 57 and 48.3 versus 39.6 months for EloRd versus Rd, 58 respectively.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received one prior line of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0044",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received one prior line of therapy\nDaraRd is likely to have OS benefit over Rd, but mature data have not been presented, while IRd has no OS benefit over Rd. For relapsed patients with high-risk cytogenetics, although different cut-off values are used for the definition of del17p positivity, all above triplets have shown better results compared with Rd; however, the combination of a PI with Rd, i.e. KRd or IRd, along with DaraRd seem to offer the best benefit to date.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received one prior line of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0045",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received one prior line of therapy\nElderly patients who received Rd upfront without Dara 59 or patients who received lenalidomide maintenance after ASCT and are progressing (lenalidomide-refractory patients), according to previous guidelines, could receive either K plus dexamethasone (Kd) or Dara and bortezomib plus dexamethasone (DaraVd) (patients treated with Kd or DaraVd had significantly improved PFS compared with Vd). 60,61 Three phase III studies suggest that the combination of pomalidomide with bortezomib and dexamethasone (PomVd) and the combinations of Dara or Isa with K and dexamethasone (DaraKd or IsaKd) are new options for this setting. 60-62 In the first study, PomVd ( n ¼ 278) was compared with Vd ( n ¼ 270) in RRMM patients who had received 1-3 prior lines of therapy that included lenalidomide. More than 70% of the patients were refractory to lenalidomide. After a median follow-up of 16 months,",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received one prior line of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0046",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nM. A. Dimopoulos et al.\nPomVd improved mPFS in the study population (11.2 versus 7.1 months; HR 0.61; P < 0.0001) as well as in patients refractory to lenalidomide (9.5 versus 5.6 months; P ¼ 0.0008) and in patients refractory to lenalidomide who received only 1 prior line of treatment (17.8 versus 9.5 months; P ¼ 0.03). 62 PomVd was approved by the EMA in May 2019.\nIn the second study (CANDOR), DaraKd was compared with Kd in RRMM patients who had received 1 prior line of therapy. This study showed that the mPFS was not reached for the DaraKd group and it was 15.8 months for the Kd group (HR 0.63; P ¼ 0.0014). DaraKd resulted in a better PFS benefit both among lenalidomide-exposed (HR 0.52) and lenalidomide-refractory patients (HR 0.45). 63",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "M. A. Dimopoulos et al."
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0047",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nM. A. Dimopoulos et al.\nFinally, in the third study, which was reported at the European Hematology Association (EHA) 2020 meeting, only 302 patients with RRMM and 1-3 prior lines of therapy were randomised to receive either IsaKd ( n ¼ 179) or Kd ( n ¼ 123). At a median follow-up of 20.7 months, mPFS was not reached for IsaKd whereas it was 19.1 months for Kd (HR 0.53; P ¼ 0.0007). 64\nThus, PomVd, DaraKd and IsaKd are recommended therapies for patients who were previously exposed or are refractory to lenalidomide, while DaraKd or IsaKd can also be given in patients who are refractory to bortezomib.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "M. A. Dimopoulos et al."
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0048",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nM. A. Dimopoulos et al.\nThe approval of Dara-based regimens (DaraVTD, DaraVMP and DaraRd) and of VRd, as first-line therapy for myeloma patients, makes the treatment of second and subsequent lines of therapy very challenging. Although there is some evidence that Dara retreatment can be efficacious in some patients, 65,66 there are no data for Dara retreatment at second line.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "M. A. Dimopoulos et al."
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0049",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nM. A. Dimopoulos et al.\nVenetoclax is a selective Bcl-2 inhibitor that promotes MM cell apoptosis. The phase III BELLINI trial evaluated the combination of venetoclax with Vd (VenVd) compared with Vd among RRMM patients, who had received 1-3 prior lines of therapy and were PI-sensitive. A significant PFS benefit was reported with VenVd among patients with t(11;14) (HR 0.10; P ¼ 0.003) and those with high BCL2 expression (HR 0.26; P < 0.001) but no OS difference was shown in this population. On the contrary, Vd was superior to VenVd in terms of OS among patients without t(11;14) and low BCL2 (HR 3.13; P ¼ 0.019). 67 Therefore, VenVd is an option only for patients with t(11;14) or high BCL2 levels who have failed lenalidomide and are sensitive to PI. VenVd is awaiting EMA approval.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "M. A. Dimopoulos et al."
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0050",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nM. A. Dimopoulos et al.\nSelinexor is an oral, selective inhibitor of XPO1-mediated nuclear export, leading to the reactivation of tumoursuppressor proteins. Selinexor in combination with Vd (SVd) was compared with Vd in a phase III study with 402 patients with RRMM who received 1-3 prior lines of therapy. SVd significantly prolonged mPFS compared with Vd (13.9 versus 9.4 months, HR 0.70, P ¼ 0.0066), suggesting that SVd might be another option in patients who were treated with lenalidomide-based regimens upfront. 68 SVd is awaiting EMA approval.\nIn Figure 2, the possible options for second-line therapy, taking into consideration the previous line and the refractoriness to specific agents, are described. For Darapreviously exposed or -refractory patients, the recommendations are based on panel opinion as there is no evidence for the efficacy of the approved second-line regimens in these patients to date.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "M. A. Dimopoulos et al."
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0051",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received two or more prior lines of therapy\nTreatment of RRMM patients who received two or more prior lines of therapy is becoming challenging. 69 A recent study revealed that patients who are refractory to two PIs, two IMiDs and a CD38 mAb have an mOS of 5.6 months only. 70 For patients who have been exposed or are refractory to both bortezomib and lenalidomide, who have not received an mAb, DaraKd or IsaKd are suitable options. The combinations of Elo or Isa with pomalidomide and dexamethasone (EloPd and IsaPd, respectively) are suitable options for patients who have failed \u0015 2 lines of previous therapies, including lenalidomide and a PI, based on the results of two studies. The first was a phase II study, in which patients were randomly assigned to receive either EloPd ( n ¼ 60) or Pd ( n ¼ 57). After a follow-up period of 9 months, the mPFS was 10.3 months in the EloPd group and 4.7 in the Pd group (HR 0.54; P ¼ 0.008).",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received two or more prior lines of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0052",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received two or more prior lines of therapy\n71 The second was a phase III study, in which patients were randomised to receive either IsaPd ( n ¼ 154) or Pd ( n ¼ 153). At a median follow-up of 11.6 months, mPFS was 11.5 months in the IsaPd group versus 6.5 months in the Pd group (HR 0.596; P ¼ 0.001). 72 EloPd and IsaPd were recently approved by the EMA in this setting.\nThe combination of Dara with pomalidomide and dexamethasone (DaraPd) has been approved by the FDA for patients who have failed \u0015 2 lines of previous therapies, including lenalidomide and a PI. This was based on a phase II non-randomised study where DaraPd was given in 103 patients with RRMM. At a median follow-up of 13 months, the mPFS was 8.8 months and the mOS was 17.5 months. 73 DaraPd has not yet been approved by the EMA, as the results of the phase III APOLLO study (DaraPd versus Pd) are pending.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received two or more prior lines of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0053",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received two or more prior lines of therapy\nPatients with t(11;14), who are refractory to lenalidomide and are PI-sensitive may be treated with VenVd, when this regimen is licensed, as previously discussed.\nFor triple-class refractory patients, selinexordexamethasone (Sd) or belantamab mafodotin monotherapy may be suitable options. In a phase II study with 122 RRMM patients (median number of 7 prior lines of therapy), oral selinexor was given with dexamethasone twice weekly. An mPFS of 3.7 months and an mOS of 8.6 months were reported. Fatigue, nausea and decreased appetite were common and were typically grade 1 or 2 events; grade 3 events were noted in up to 25% of patients and no grade 4 events were reported. 74",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received two or more prior lines of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0054",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received two or more prior lines of therapy\nBelantamab mafodotin is an antibody-drug conjugate targeting B-cell maturation antigen (BCMA). In a phase II study, 196 patients with triple-class refractory MM received The three different fl ow-charts shown in this fi gure depict three different scenarios d depending on the fi rst-line treatment given (from left to right):\nFigure 2. Second-line options for MM patients who received VRd and Dara-based front-line therapies.\n- \u000f second-line options after VRd fi rst-line treatment\n- \u000f second-line options after DaraVMP or DaraVTD fi rst-line treatment.\n- \u000f second-line options after DaraRd fi rst-line treatment and",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received two or more prior lines of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0055",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received two or more prior lines of therapy\nDara, daratumumab; Elo, elotuzumab; Isa, isatuximab; Ixa, ixazomib; K, car fi lzomib; Kd, car fi lzomib/dexamethasone; MM, multiple myeloma; PomVd, pomalidomide/bortezomib/dexamethasone; Rd, lenalidomide/dexamethasone;\nS, selinexor; Vd, bortezomib/dexamethasone; VMP, bortezomib/melphalan/prednislone; VRd, bortezomib/lenalidomide/dexamethasone; Ven, venetoclax; VTD, bortezomib/thalidomide/dexamethasone.\na Patients with t(11;14).\nb Patients who progress while on monthly Dara are considered as Dara-refractory.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received two or more prior lines of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0056",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received two or more prior lines of therapy\nc All recommendations for patients who receive front-line therapy with Dara-based therapies are based on panel consensus as there are no trials evaluating regimens in second-line therapy that include patients refractory or exposed to Dara.\nFigure 3. Recommendations for MM patients who receive a third or subsequent line of therapy.\nDara, daratumumab; Elo, elotuzumab; IMiD, immunomodulatory drug; Isa, isatuximab; Kd, car fi lzomib/dexamethasone; mAb, monoclonal antibody; MM, multiple myeloma; PCd, pomalidomide/cyclophosphamide/dexamethasone; Pd, pomalidomide/dexamethasone; PI, proteasome inhibitor; S, selinexor; Sd, selinexor/dexamethasone; Vd, bortezomib/dexamethasone; Ven, venetoclax.\na Only phase IB data are published for DaraPd. Publication of phase III data are expected in 2021.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received two or more prior lines of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0057",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received two or more prior lines of therapy\nb For patients with t(11;14) or high BCL2 levels.\ntwo different doses of belantamab mafodotin (2.5 and 3.4 mg/kg). The mPFS was 2.9 and 4.9 months for the two doses, respectively. The most common grade 3-4 adverse events included keratopathy (27% and 21% of patients for the two doses, respectively), thrombocytopaenia and anaemia. 75 Melflufen may also be beneficial in Dara and pomalidomide-refractory patients but the results of the phase III trial have not yet been reported. 76\nFigure 3 summarises the recommendations for RRMM patients who receive third or subsequent lines of therapy.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received two or more prior lines of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0058",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received two or more prior lines of therapy\nImmunotherapy strategies targeting BCMA or other antigens on the surface of myeloma cells, including bispecific T-cell engagers (BiTEs) and chimeric antigen receptor T (CAR-T) cells, are under clinical investigation in RRMM patients. Results for the first published study with a CAR-T cell product in myeloma patients showed that infusion of bb2121 in 33 consecutive patients with multi-refractory disease resulted in an objective response rate of 85%, including 15 patients (45%) with CR; all were MRD-negative. The mPFS was 11.8 months. CAR-T cell expansion was associated with better responses and CAR-T cells persisted up to 1 year after the infusion. A total of 25 patients (76%) had cytokine release syndrome, while neurological toxic effects occurred in 14 patients (42%).",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received two or more prior lines of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0059",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPatients who have received two or more prior lines of therapy\n77 Several studies using other CAR-T cell products or T-cell engagers (TCEs) were reported in the American Society of Clinical Oncology (ASCO) and EHA 2020 meetings and had similar results, suggesting that these immunotherapy techniques may increase survival of myeloma patients (see Supplementary Material, available at https://doi.org/10.1 016/j.annonc.2020.11.014, section on novel immunotherapies for myeloma).",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Patients who have received two or more prior lines of therapy"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0060",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nRecommendations\nPatients who receive second-line therapy\n- \u000f Second-line ASCT is an option for patients who received primary therapy that included an ASCT followed by lenalidomide maintenance and had an initial remission duration of \u0015 36 months (panel consensus).\n- \u000f Patients who had received a bortezomib-based therapy upfront without lenalidomide or Dara should receive an Rd-based regimen, i.e. KRd, DaraRd, IRd or EloRd [I, A]. DaraRd provides the best PFS for these patients, while only KRd and EloRd showed an OS benefit over Rd to date.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Recommendations"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0061",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nRecommendations\n- \u000f Patients who are refractory to lenalidomide upfront could receive either PomVD, DaraKd, IsaKd or DaraVd [I, A]. PomVd is the approved indication with best results, in terms of PFS, as second-line therapy in lenalidomide-refractory patients. DaraKd has given the best reported PFS to date in lenalidomide-refractory patients, but DaraKd is awaiting EMA approval. Similarly, IsaKd and SVd, which are also suitable for this setting [I, A], have not yet been approved by the EMA.\n- \u000f VenVd is a suitable option for patients with t(11;14) who have failed lenalidomide and are sensitive to PIs [I, A], if available.\nPatients at third and subsequent lines of treatment",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Recommendations"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0062",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nRecommendations\n- \u000f For patients who have been exposed or are refractory to both bortezomib and lenalidomide, DaraKd [I, A], IsaPd [I, A], IsaKd [I, A] and EloPd [II, B] are recommended.\n- \u000f Patients with t(11;14), who are refractory to lenalidomide and are PI-sensitive may be treated with VenVd [I, A], if available.\n- \u000f For triple-class refractory patients, Sd or belantamab mafodotin monotherapy is recommended [II, B], if available. Results of phase III studies of melflufen, TCEs and CAR-Ts in triple-class refractory patients are awaited.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Recommendations"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0063",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nMANAGEMENT OF PLASMA CELL LEUKAEMIA\nPrimary plasma cell leukaemia (PPCL) is a rare and aggressive variant of MM, operationally defined by the presence of 20% and/or an absolute number > 2 - 10 9 /l of clonal plasma cells in the peripheral blood without a previous history of MM. 78 The cut-off value of circulating plasma cells for the definition of PCL may be reduced to 5% in the near future, as the survival of these patients is similar to those with 20% of circulating plasma cells. 74 PPCL should be distinguished from secondary PCL, which generally constitutes the leukaemic evolution of a pre-existing, end-stage RRMM, and from extramedullary myeloma. Diagnostic work-up and staging procedures in PPCL are similar to those applied in MM. However, they have to be implemented by peripheral blood analysis for measuring circulating PC count and PET-CT for detecting possible extramedullary lesions. 79",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "MANAGEMENT OF PLASMA CELL LEUKAEMIA"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0064",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nMANAGEMENT OF PLASMA CELL LEUKAEMIA\nThe outcome of patients with PCL remains poor and the mOS is around 1 year. 78,79 There are no precise guidelines for the treatment of PPCL due to the lack of phase III trials in this setting. Only two prospective phase II studies have been published so far for PPCL. 80,81 Overall, treatment should be immediate and possibly oriented toward bortezomib and/or lenalidomide-based multiphase approaches in combination with chemotherapy agents, with short treatment-free intervals. It should ideally include induction, double ASCT, consolidation and maintenance [II, B]. KRd may be another option for these patients 82 but more data are needed before a recommendation can be made for PCL patients.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "MANAGEMENT OF PLASMA CELL LEUKAEMIA"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0065",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nMANAGEMENT OF PLASMA CELL LEUKAEMIA\nAllo-SCT should be considered in selected cases [III, C]. In a recent study, 71 patients (median age 56 years) with PPCL underwent an allo-SCT and the 4-year outcomes were: nonrelapse mortality 12%, PFS 19% and OS 31%. 83 Thus, in patients younger than 50 years of age with a suitable donor, a myeloablative allo-SCT can be considered. Otherwise, a tandem transplant with an ASCT followed by a reducedintensity conditioning allo-SCT if a related or an unrelated donor is available can be considered [IV, C].\nPatients not eligible for transplant procedures should preferably receive continuous treatment [III, C]. In relapsed/ refractory PPCL, a switch to drugs not used at diagnosis should be considered, favouring combinations of lenalidomide or pomalidomide plus dexamethasone with K or mAbs",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "MANAGEMENT OF PLASMA CELL LEUKAEMIA"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0066",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nMANAGEMENT OF PLASMA CELL LEUKAEMIA\n(Dara or Elo) (expert consensus). See Supplementary Table S6, available at https://doi.org/10. 1016/j.annonc.202 0.11.014, for summary recommendations.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "MANAGEMENT OF PLASMA CELL LEUKAEMIA"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0067",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nMANAGEMENT OF SOLITARY PLASMACYTOMA\nSolitary plasmacytoma is an infrequent form of plasma cell neoplasm that presents as a single mass of monoclonal plasma cells, with either extramedullary or intraosseous location. 84,85 Clonal PCs are typically absent in the BM aspirate by conventional morphology or immunohistochemistry and there are no other MM features (hypercalcaemia, anaemia or renal disease attributable to MM). 8 In some patients, a BM aspiration can detect a low monoclonal plasma cell infiltration, which indicates a high risk of early progression to an overt myeloma disease. 84,85 Furthermore, in a study following the use of high sensitivity flow cytometry, half of the patients showed occult BM infiltration and half of these cases progressed at 2 years. 86 Thus, detection of clonal PC using sensitive techniques in the BM is suggested [II, B] and systemic treatment of myeloma should be considered in these patients [III, B].",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "MANAGEMENT OF SOLITARY PLASMACYTOMA"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0068",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nMANAGEMENT OF SOLITARY PLASMACYTOMA\nBefore treatment initiation, whole-body magnetic resonance imaging (MRI) and PET-CT should be carried out to exclude the presence of multiple plasmacytomas, commending systemic treatment instead of radiotherapy (RT) [I, A]. 6,87 Local high-dose RT is the preferred treatment of choice [II, A], but about two-thirds of patients develop MM at 10 years ' follow-up. 88 With current staging techniques, i.e. NGF and PET-CT, the incidence of solitary plasmacytoma is expected to decrease and the cure rate to increase. See Supplementary Table S6, available at https://doi.org/10. 1016/j.annonc.2020.11.014, for summary recommendations.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "MANAGEMENT OF SOLITARY PLASMACYTOMA"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0069",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nSUPPORTIVE CARE\nRecommendations for the management of myeloma complications, i.e. bone disease, anaemia, BM failure, infections, vaccination strategies and renal impairment, are described in the Supplementary Material, available at https://doi. org/10.1016/j.annonc.2020.11.014, in the section on Supportive Care.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "SUPPORTIVE CARE"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0070",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nFOLLOW-UP AND LONG-TERM IMPLICATIONS\nTable 1 includes all tests that have to be carried out during follow-up of myeloma patients. Full blood count, serum and urine electrophoresis and serum-free light chain (sFLC) determination, creatinine and calcium tests should be carried out monthly or at least every 3 months. sFLC should be used to detect light chain escape. In cases of relapsed patients with no positivity for del17p or add1q at diagnosis, FISH analysis for del17p and add1q should be carried out to reveal high-risk relapse. In case of bone pain, whole-body low-dose CT (WBLD-CT), MRI or PET-CT should be carried out to detect new bone lesions. 85\nMM has for a long time been considered as an incurable disease. Recent trials incorporating novel agents and ASCT report a statistical cure fraction of more than 15%. 1,22 The addition of quadruplet combinations including mAbs as part of front-line therapies and novel immunotherapy strategies seems to further increase this apparent cure rate.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "FOLLOW-UP AND LONG-TERM IMPLICATIONS"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0071",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nPERSONALISED MEDICINE\nThe presence of t(11;14) in RRMM patients should be investigated to decide for venetoclax-based regimens, when available in Europe. Otherwise, no prognostic factor or staging system, including R-ISS or gene-expression profiling, is used routinely to define a risk-adapted strategy. In myeloma, more research is needed to identify molecular markers which could lead to advances in personalised medicine.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "PERSONALISED MEDICINE"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0072",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nMETHODOLOGY\nThese Clinical Practice Guidelines were developed in accordance with the ESMO standard operating procedures for Clinical Practice Guidelines development www.esmo.org/ Guidelines/ESMO-Guidelines-Methodology. An interdisciplinary panel of clinical experts on MM, members of ESMO, EHA and EMN, selected the relevant literature. Levels of evidence and grades of recommendations were assigned according to the adapted Infectious Diseases Society of America-United States Public Health Service Grading System (Supplementary Table S7, available at https://doi.org/10.1 016/j.annonc. 2020.11.014). 89 Statements without grading were considered justified standard clinical practice by the experts.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "METHODOLOGY"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0073",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nACKNOWLEDGEMENTS\nThe authors thank all those who contributed to this manuscript on behalf of the EHA and ESMO.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "ACKNOWLEDGEMENTS"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0074",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nFUNDING\nNo external funding has been received for the preparation of these guidelines. Production costs have been covered by ESMO from central funds.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "FUNDING"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0075",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nDISCLOSURE\nMAD reported consultancy and honoraria from Janssen, Celgene, Takeda, Amgen and Bristol Myers Squibb; PM reported honoraria from Celgene, Janssen, Takeda, Amgen and Abbvie; ET reported honoraria from Bristol Myers Squibb, Janssen, Celgene, Takeda, Genesis Pharma, Amgen, Sanofi and Novartis; research funding from Janssen, Amgen,Takeda, Sanofi and Genesis Pharma; MVM reported honoraria from lectures and boards from Janssen, Celgene, Amgen, Takeda, Abbvie, GlaxoSmithKline, Adaptive, Roche and Seattle Genetics; SZ reported participation in advisory boards for Takeda, Celgene, Janssen, Sanofi and Oncopeptides and research funding from Celgene, Janssen and Takeda; GC reported being a member of speaker bureau for Takeda, Bristol Myers Squibb, Celgene, Amgen, Sanofi and Janssen and has received research grants from Bristol Myers Squibb, Celgene",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "DISCLOSURE"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0076",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\nand Takeda; MD reported honoraria from Abbvie, Adaptive Biotechnologies, Amgen, Bristol Myers Squibb, Celgene, Janssen, Karyopharm, Sanofi and Takeda and has received research funding from Bristol Myers Squibb, Celgene, Janssen and Takeda; RH reported consultant or advisory roles for Janssen, Amgen, Celgene, AbbVie, Bristol Myers Squibb, Novartis, PharmaMar and Takeda; honoraria from Janssen, Amgen, Celgene, Bristol Myers Squibb, PharmaMar and Takeda and has received research grants from Janssen, Amgen, Celgene, Bristol Myers Squibb, Novartis and Takeda; FS reported honoraria from Amgen, Celgene, Bristol Myers Squibb, Takeda, Abbvie, Janssen, Novartis, SkyliteDX, Oncopeptides, Sanofi, GlaxoSmithKline, Adaptive and Merck Sharp & Dohme;",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0077",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\nMC reported honoraria from Janssen, Celgene, Amgen, Bristol Myers Squibb, Takeda, AbbVie, Sanofi and Adaptive Biotechnologies and speaker ' s bureau membership for Janssen and Celgene; HG reported grants from Amgen, Bristol Myers Squibb, Celgene, Chugai, Dietmar-HoppFoundation, Janssen, John Hopkins University and Sanofi; research support from Amgen, Bristol Myers Squibb, Celgene, Chugai, Janssen, Incyte, Molecular Partners, Merck Sharp & Dohme, Sanofi, Mundipharma, Takeda and Novartis; participation in advisory boards for Adaptive Biotechnology, Amgen, Bristol Myers Squibb, Celgene, Janssen, Sanofi and Takeda; honoraria from Academy2 GmbH & Co.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0078",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\nKG, Amgen, ArtTempi, Bristol Myers Squibb, Celgene, Chop GmbH, Chugai, FomF GmbH, GlaxoSmithKline, GWT Forschung und Innovation Dresden, InVo Institut für Versorgungsforschung in der Onkologie GbR, Janssen, Kompetenznetz Maligne Lymphome (KML), MedConcept GmbH, Medical Communication GmbH, New Concept Oncology, Novartis, Omnia Med Deutschland and Sanofi; TF reported speaker and advisory roles for Janssen, Bristol Myers Squibb and Takeda; role for Roche, Sanofi, Karyopharm and Oncopeptides and speaker role for Amgen; HE reported consulting and advisory roles for Bristol Myers Squibb, Celgene, Janssen, Amgen, Takeda, Sanofi and GlaxoSmithKline; research funding from Bristol Myers Squibb, Celgene, Janssen, Amgen, GlaxoSmithKline and Sanofi;",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0079",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nAnnals of Oncology\nhonoraria from Bristol Myers Squibb, Celgene, Amgen, Takeda, Sanofi and GlaxoSmithKline; MB has received honoraria from Sanofi, Celgene, Amgen, Janssen, Novartis, Bristol Myers Squibb and AbbVie; has served on advisory boards for Janssen and GlaxoSmithKline; has received research funding from Sanofi, Celgene, Amgen, Janssen, Novartis, Bristol Myers Squibb and Mundipharma; JS-M reported consultancy for Amgen, Bristol Myers Squibb, Celgene, Janssen, Merck Sharp & Dohme, Novartis, GlaxoSmithKline, Takeda, Sanofi and Roche; PS reported honoraria and advisory roles for Celgene, Janssen, Amgen, Takeda, Bristol Myers Squibb and Skyline and research funding from Celgene, Amgen, Janssen and Takeda; UM reported honoraria from Celgene, Janssen, Amgen, Takeda, AbbVie, Bristol Myers Squibb and Sanofi.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0080",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n1. [Usmani SZ, Hoering A, Cavo M, et al. Clinical predictors of long-term survival in newly diagnosed transplant eligible multiple myeloma - an IMWG Research Project. Blood Cancer J . 2018;8:123.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref1)\n2. [Moreau P, San Miguel J, Sonneveld P, et al. Multiple myeloma: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up. Ann Oncol . 2017;28:iv52-iv61.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref2)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0081",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n3. [Kumar S, Paiva B, Anderson KC, et al. International Myeloma Working Group consensus criteria for response and minimal residual disease assessment in multiple myeloma. Lancet Oncol . 2016;17: e328-e346.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref3)\n4. [Perrot A, Lauwers-Cances V, Corre J, et al. Minimal residual disease negativity using deep sequencing is a major prognostic factor in multiple myeloma. Blood . 2018;132:2456-2464.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref4)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0082",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n5. [Munshi NC, Avet-Loiseau H, Rawstron AC, et al. Association of minimal residual disease with superior survival outcomes in patients with multiple myeloma: a meta-analysis. JAMA Oncol . 2017;3:28-35.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref5)\n6. [Cavo M, Terpos E, Nanni C, et al. Role of (18)F-FDG PET/CT in the diagnosis and management of multiple myeloma and other plasma cell disorders: a consensus statement by the International Myeloma Working Group. Lancet Oncol . 2017;18:e206-e217.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref6)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0083",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n7. [Avet-Loiseau H, Ludwig H, Landgren O, et al. Minimal residual disease status as a surrogate endpoint for progression-free survival in newly diagnosed multiple myeloma studies: a meta-analysis. Clin Lymphoma Myeloma Leuk . 2020;20:e30-e37.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref7)\n8. [Rajkumar SV, Dimopoulos MA, Palumbo A, et al. International Myeloma Working Group updated criteria for the diagnosis of multiple myeloma. Lancet Oncol . 2014;15:e538-548.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref8)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0084",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n9. [Rajkumar SV, Landgren O, Mateos MV. Smoldering multiple myeloma. Blood . 2015;125:3069-3075.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref9)\n10. [Mateos MV, Hernandez MT, Giraldo P, et al. Lenalidomide plus dexamethasone for high-risk smoldering multiple myeloma. N Engl J Med . 2013;369:438-447.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref10)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0085",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n11. [Mateos MV, Hernandez MT, Giraldo P, et al. Lenalidomide plus dexamethasone versus observation in patients with high-risk smouldering multiple myeloma (QuiRedex): long-term follow-up of a randomised, controlled, phase 3 trial. Lancet Oncol . 2016;17:1127-1136.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref11)\n12. [Lonial S, Jacobus S, Fonseca R, et al. Randomized trial of lenalidomide versus observation in smoldering multiple myeloma. J Clin Oncol . 2020;38:1126-1137.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref12)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0086",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n13. [Landgren CO, Chari A, Cohen YC, et al. Daratumumab monotherapy for patients with intermediate-risk or high-risk smoldering multiple myeloma: a randomized, open-label, multicenter, phase 2 study (CENTAURUS). Leukemia . 2020;34:1840-1852.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref13)\n14. [Cavo M, Gay F, Patriarca F, et al. Double autologous stem cell transplantation significantly prolongs progression-free survival and overall survival in comparison with single autotransplantation in newly diagnosed multiple myeloma: an analysis of phase 3 EMN02/HO95 study. Blood . 2017;130(suppl 1):401.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref14)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0087",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n15. [Attal M, Lauwers-Cances V, Hulin C, et al. Lenalidomide, bortezomib, and dexamethasone with transplantation for myeloma. N Engl J Med . 2017;376:1311-1320.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref15)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0088",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n16. [Cavo M, Gay F, Beksac M, et al. Autologous haematopoietic stem-cell transplantation versus bortezomib-melphalan-prednisone, with or without bortezomib-lenalidomide-dexamethasone consolidation therapy, and lenalidomide maintenance for newly diagnosed multiple myeloma (EMN02/HO95): a multicentre, randomised, open-label, phase 3 study. Lancet Haematol . 2020;7:e456-e468.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref16)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0089",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n17. [Sonneveld P, Goldschmidt H, Rosinol L, et al. Bortezomib-based versus nonbortezomib-based induction treatment before autologous stemcell transplantation in patients with previously untreated multiple myeloma: a meta-analysis of phase III randomized, controlled trials. J Clin Oncol . 2013;31:3279-3287.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref17)\n18. [Moreau P, Hulin C, Macro M, et al. VTD is superior to VCD prior to intensive therapy in multiple myeloma: results of the prospective IFM2013-04 trial. Blood . 2016;127:2569-2574.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref18)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0090",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n19. [Mai EK, Bertsch U, Durig J, et al. Phase III trial of bortezomib, cyclophosphamide and dexamethasone (VCD) versus bortezomib, doxorubicin and dexamethasone (PAd) in newly diagnosed myeloma. Leukemia . 2015;29:1721-1729.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref19)\n20. [Rosinol L, Oriol A, Rios R, et al. Bortezomib, lenalidomide, and dexamethasone as induction therapy prior to autologous transplant in multiple myeloma. Blood . 2019;134:1337-1345.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref20)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0091",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n21. [Voorhees PM, Kaufman JL, Laubach JP, et al. Daratumumab, lenalidomide, bortezomib, and dexamethasone for transplant-eligible newly diagnosed multiple myeloma: the GRIFFIN trial. Blood . 2020;136:936945.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref21)\n22. [Joseph NS, Kaufman JL, Dhodapkar MV, et al. Long-term follow-up results of lenalidomide, bortezomib, and dexamethasone induction therapy and risk-adapted maintenance approach in newly diagnosed multiple myeloma. J Clin Oncol . 2020;38:1928-1937.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref22)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0092",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n23. [Rosinol L, Hebraud B, Oriol A, et al. Integrated analysis of bortezomiblenalidomide-dexamethasone vs bortezomib-thalidomide-dexamethasone in transplant-eligible newly diagnosed myeloma. Clin Lymphoma Myeloma Leuk . 2019;19(suppl):E1-E2.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref23)\n24. [Moreau P, Attal M, Hulin C, et al. Bortezomib, thalidomide, and dexamethasone with or without daratumumab before and after autologous stem-cell transplantation for newly diagnosed multiple myeloma (CASSIOPEIA): a randomised, open-label, phase 3 study. Lancet . 2019;394:29-38.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref24)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0093",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n25. [Moreau P, Attal M, Hulin C, et al. Phase 3 randomized study of daratumumab þ bortezomib/thalidomide/dexamethasone (D-VTd) vs VTd in transplant-eligible newly diagnosed multiple myeloma: CASSIOPEIA Part 1 results. J Clin Oncol . 2019;37(suppl 15):8003.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref25)\n26. [Gay F, Cerrato C, Petrucci M, et al. Efficacy of carfilzomib lenalidomide dexamethasone (KRd) with or without transplantation in newly diagnosed myeloma according to risk status: results from the FORTE trial. J Clin Oncol . 2019;37(suppl 15):8002.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref26)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0094",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n27. [Blanes M, Lahuerta JJ, Gonzalez JD, et al. Intravenous busulfan and melphalan as a conditioning regimen for autologous stem cell transplantation in patients with newly diagnosed multiple myeloma: a matched comparison to a melphalan-only approach. Biol Blood Marrow Transplant . 2013;19:69-74.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref27)\n28. [Blanes M, Lorenzo JI, Ribas P, et al. Intravenous busulfan plus melphalan versus melphalan alone as conditioning regimen for patients with multiple myeloma. Ann Hematol . 2019;98:2013-2015.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref28)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0095",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n29. [Roussel M, Hebraud B, Lauwers-Cances V, et al. Bortezomib and highdose melphalan vs. high-dose melphalan as conditioning regimen before autologous stem cell transplantation in de novo multiple myeloma patients: a phase 3 study of the Intergroupe Francophone Du Myelome (IFM 2014-02). Blood . 2017;130(suppl 1):398.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref29)\n30. [Stadtmauer EA, Pasquini MC, Blackwell B, et al. Autologous transplantation, consolidation, and maintenance therapy in multiple myeloma: results of the BMT CTN 0702 trial. J Clin Oncol . 2019;37:589-597.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref30)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0096",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n31. [Hari P, Pasquini M, Stadtmauer E, et al. Long-term follow-up of BMT CTN 0702 (STaMINA) of postautologous hematopoietic cell transplantation (autoHCT) strategies in the upfront treatment of multiple myeloma (MM). J Clin Oncol . 2020;38(suppl 15):8506.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref31)\n32. [Giralt S, Costa LJ, Maloney D, et al. Tandem autologous-autologous versus autologous-allogeneic hematopoietic stem cell transplant for patients with multiple myeloma: long-term follow-up results from the Blood and Marrow Transplant Clinical Trials Network 0102 Trial. Biol Blood Marrow Transplant . 2020;26:798-804.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref32)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0097",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n33. [Attal M, Lauwers-Cances V, Marit G, et al. Lenalidomide maintenance after stem-cell transplantation for multiple myeloma. N Engl J Med . 2012;366:1782-1791.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref33)\n34. [McCarthy PL, Owzar K, Hofmeister CC, et al. Lenalidomide after stemcell transplantation for multiple myeloma. N Engl J Med . 2012;366: 1770-1781.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref34)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0098",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n35. [McCarthy PL, Holstein SA, Petrucci MT, et al. Lenalidomide maintenance after autologous stem-cell transplantation in newly diagnosed multiple myeloma: a meta-analysis. J Clin Oncol . 2017;35: 3279-3289.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref35)\n36. [Jackson GH, Davies FE, Pawlyn C, et al. Lenalidomide maintenance versus observation for patients with newly diagnosed multiple myeloma (Myeloma XI): a multicentre, open-label, randomised, phase 3 trial. Lancet Oncol . 2019;20:57-73.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref36)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0099",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n37. [Goldschmidt H, Lokhorst HM, Mai EK, et al. Bortezomib before and after high-dose therapy in myeloma: long-term results from the phase III HOVON-65/GMMG-HD4 trial. Leukemia . 2018;32:383-390.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref37)\n38. [Dimopoulos MA, Gay F, Schjesvold F, et al. Oral ixazomib maintenance following autologous stem cell transplantation (TOURMALINE-MM3): a](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref38)\n19. [double-blind, randomised, placebo-controlled phase 3 trial. Lancet . 2019;393:253-264.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref38)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0100",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n39. [San Miguel JF, Schlag R, Khuageva NK, et al. Bortezomib plus melphalan and prednisone for initial treatment of multiple myeloma. N Engl J Med . 2008;359:906-917.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref39)\n40. [Benboubker L, Dimopoulos MA, Dispenzieri A, et al. Lenalidomide and dexamethasone in transplant-ineligible patients with myeloma. N Engl J Med . 2014;371:906-917.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref40)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0101",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n41. [Durie BGM, Hoering A, Abidi MH, et al. Bortezomib with lenalidomide and dexamethasone versus lenalidomide and dexamethasone alone in patients with newly diagnosed myeloma without intent for immediate autologous stem-cell transplant (SWOG S0777): a randomised, openlabel, phase 3 trial. Lancet . 2017;389:519-527.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref41)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0102",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n42. [Kumar S, Jacobus S, Cohen A, et al. Carfilzomib, lenalidomide, and dexamethasone (KRd) versus bortezomib, lenalidomide, and dexamethasone (VRd) for initial therapy of newly diagnosed multiple myeloma (NDMM): results of ENDURANCE (E1A11) phase III trial. J Clin Oncol . 2020;38(suppl18). abstr LBA3.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref42)\n43. [Mateos MV, Dimopoulos MA, Cavo M, et al. Daratumumab plus bortezomib, melphalan, and prednisone for untreated myeloma. N Engl J Med . 2018;378:518-528.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref43)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0103",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n44. [Mateos MV, Cavo M, Blade J, et al. Overall survival with daratumumab, bortezomib, melphalan, and prednisone in newly diagnosed multiple myeloma (ALCYONE): a randomised, open-label, phase 3 trial. Lancet . 2020;395:132-141.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref44)\n45. [Facon T, Kumar S, Plesner T, et al. Daratumumab plus lenalidomide and dexamethasone for untreated myeloma. N Engl J Med . 2019;380:21042115.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref45)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0104",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n46. [Ponisch W, Mitrou PS, Merkle K, et al. Treatment of bendamustine and prednisone in patients with newly diagnosed multiple myeloma results in superior complete response rate, prolonged time to treatment failure and improved quality of life compared to treatment with melphalan and prednisone - a randomized phase III study of the East German Study Group of Hematology and Oncology (OSHO). J Cancer Res Clin Oncol . 2006;132:205-212.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref46)\n47. [Palumbo A, Hajek R, Delforge M, et al. Continuous lenalidomide treatment for newly diagnosed multiple myeloma. N Engl J Med . 2012;366:1759-1769.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref47)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0105",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n48. [Dimopoulos M, \u0014 Spi \u0014 cka I, Quach H, et al. Ixazomib as postinduction maintenance for patients with newly diagnosed multiple lyeloma not undergoing autologous stem cell transplantation: The phase III TOURMALINE-MM4 trial. J Clin Oncol . 2020;38(34):4030-4041.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref48)\n49. [Cook G, Ashcroft AJ, Cairns DA, et al. The effect of salvage autologous stem-cell transplantation on overall survival in patients with relapsed multiple myeloma (final results from BSBMT/UKMF Myeloma X Relapse [Intensive]): a randomised, open-label, phase 3 trial. Lancet Haematol . 2016;3:e340-351.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref49)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0106",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n50. [Goldschmidt H, Baertsch MA, Schlenzka J, et al. Salvage autologous transplant and lenalidomide maintenance vs. lenalidomide/ dexamethasone for relapsed multiple myeloma: the randomized GMMG phase III trial ReLApsE. Leukemia . 2020. In press.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref50)\n51. [Giralt S, Garderet L, Durie B, et al. American Society of Blood and Marrow Transplantation, European Society of Blood and Marrow Transplantation, Blood and Marrow Transplant Clinical Trials Network, and International Myeloma Working Group consensus conference on salvage hematopoietic cell transplantation in patients with relapsed multiple myeloma. Biol Blood Marrow Transplant . 2015;21:2039-2051.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref51)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0107",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n52. [Miller KC, Gertz MA, Buadi FK, et al. The impact of re-induction prior to salvage autologous stem cell transplantation in multiple myeloma. Bone Marrow Transplant . 2019;54:2039-2050.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref52)\n53. [Stewart AK, Rajkumar SV, Dimopoulos MA, et al. Carfilzomib, lenalidomide, and dexamethasone for relapsed multiple myeloma. N Engl J Med . 2015;372:142-152.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref53)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0108",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n54. [Dimopoulos MA, Oriol A, Nahi H, et al. Daratumumab, lenalidomide, and dexamethasone for multiple myeloma. N Engl J Med . 2016;375: 1319-1331.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref54)\n55. [Moreau P, Masszi T, Grzasko N, et al. Oral ixazomib, lenalidomide, and dexamethasone for multiple myeloma. N Engl J Med . 2016;374:16211634.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref55)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0109",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n56. [Lonial S, Dimopoulos M, Palumbo A, et al. Elotuzumab therapy for relapsed or refractory multiple myeloma. N Engl J Med . 2015;373:621-631.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref56)\n57. [Siegel DS, Dimopoulos MA, Ludwig H, et al. Improvement in overall survival with carfilzomib, lenalidomide, and dexamethasone in patients with relapsed or refractory multiple myeloma. J Clin Oncol . 2018;36:728-734.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref57)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0110",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n58. [Dimopoulos M, Weisel K, Lonial S, et al. Elotuzumab plus lenalidomide/ dexamethasone for relapsed/refractory multiple myeloma: Final overall survival results from the phase 3 ELOQUENT-2 trial. 17th International Myeloma Workshop, Boston, September 12-15, 2019. Abstract OAB-021.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref58)\n59. [Harousseau JL, Dimopoulos MA, Wang M, et al. Better quality of response to lenalidomide plus dexamethasone is associated with improved clinical outcomes in patients with relapsed or refractory multiple myeloma. Haematologica . 2010;95:1738-1744.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref59)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0111",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n60. [Dimopoulos MA, Goldschmidt H, Niesvizky R, et al. Carfilzomib or bortezomib in relapsed or refractory multiple myeloma (ENDEAVOR): an interim overall survival analysis of an open-label, randomised, phase 3 trial. Lancet Oncol . 2017;18:1327-1337.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref60)\n61. [Palumbo A, Chanan-Khan A, Weisel K, et al. Daratumumab, bortezomib, and dexamethasone for multiple myeloma. N Engl J Med . 2016;375:754-766.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref61)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0112",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n62. [Richardson PG, Oriol A, Beksac M, et al. Pomalidomide, bortezomib, and dexamethasone for patients with relapsed or refractory multiple myeloma previously treated with lenalidomide (OPTIMISMM): a randomised, open-label, phase 3 trial. Lancet Oncol . 2019;20:781-794.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref62)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0113",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n63. [Usmani S, Quach H, Mateos M-V, et al. Carfilzomib, dexamethasone, and daratumumab versus carfilzomib and dexamethasone for the treatment of patients with relapsed or refractory multiple myeloma (RRMM): Primary analysis results from the randomized, open-label, phase 3 study Candor (NCT03158688). Blood . 2019;134. LBA-6.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref63)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0114",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n64. [Moreau P, Dimopoulos M, Mikhael J, et al. Isatuximab plus carfilzomib and dexamethasone vs carfilzomib and dexamethasone in relapsed/ refractory multiple myeloma (IKEMA): interim analysis of a phase 3, randomized, open-label study. Presented at: The European Hematology Association 25th Annual Congress; June 11-21, 2020: Virtual Congress. Abstract LBA2603.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref64)\n65. [GavriatopoulouM,Kastritis E, Ntanasis-Stathopoulos I, et al.The addition of IMiDs for patients with daratumumab-refractory multiple myeloma can overcome refractoriness to both agents. Blood . 2018;131:464-467.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref65)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0115",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n66. [Nooka AK, Joseph NS, Kaufman JL, et al. Clinical efficacy of daratumumab, pomalidomide, and dexamethasone in patients with relapsed or refractory myeloma: utility of re-treatment with daratumumab among refractory patients. Cancer . 2019;125:2991-3000.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref66)\n67. [Harrison S, Cavo M, De La Rubia J, et al. T(11;14) and high BCL2 expression are predictive biomarkers of response to venetoclax in combination with bortezomib and dexamethasone in patients with relapsed/refractory multiple myeloma: Biomarker analyses from the phase 3 Bellini study. Blood . 2019;134:142.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref67)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0116",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n68. [Dimopoulos M, Delimpasi S, Simonova M, et al. Weekly selinexor, bortezomib, and dexamethasone (SVd) versus twice weekly bortezomib and dexamethasone (Vd) in patients with multiple myeloma (MM) after one to three prior therapies: initial results of the phase III BOSTON study. J Clin Oncol . 2020;38(suppl 15). abstr 8501.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref68)\n69. [Dimopoulos MA, Richardson PG, Moreau P, Anderson KC. Current treatment landscape for relapsed and/or refractory multiple myeloma. Nat Rev Clin Oncol . 2015;12:42-54.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref69)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0117",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n70. [Gandhi UH, Cornell RF, Lakshman A, et al. Outcomes of patients with multiple myeloma refractory to CD38-targeted monoclonal antibody therapy. Leukemia . 2019;33:2266-2275.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref70)\n71. [Dimopoulos MA, Dytfeld D, Grosicki S, et al. Elotuzumab plus pomalidomide and dexamethasone for multiple myeloma. N Engl J Med . 2018;379:1811-1822.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref71)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0118",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n72. [Attal M, Richardson PG, Rajkumar SV, et al. Isatuximab plus pomalidomide and low-dose dexamethasone versus pomalidomide and low-dose dexamethasone in patients with relapsed and refractory multiple myeloma (ICARIA-MM): a randomised, multicentre, openlabel, phase 3 study. Lancet . 2019;394:2096-2107.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref72)\n73. [Chari A, Suvannasankha A, Fay JW, et al. Daratumumab plus pomalidomide and dexamethasone in relapsed and/or refractory multiple myeloma. Blood . 2017;130:974-981.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref73)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0119",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n74. [Chari A, Vogl DT, Gavriatopoulou M, et al. Oral selinexordexamethasone for triple-class refractory multiple myeloma. N Engl J Med . 2019;381:727-738.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref74)\n75. [Lonial S, Lee HC, Badros A, et al. Belantamab mafodotin for relapsed or refractory multiple myeloma (DREAMM-2): a two-arm, randomised, open-label, phase 2 study. Lancet Oncol . 2020;21:207221.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref75)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0120",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n76. [Richardson PG, Bringhen S, Voorhees P, et al. Melflufen plus dexamethasone in relapsed and refractory multiple myeloma (O-12-M1): a multicentre, international, open-label, phase 1-2 study. Lancet Haematol . 2020;7:e395-e407.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref76)\n77. [Raje N, Berdeja J, Lin Y, et al. Anti-BCMA CAR T-cell therapy bb2121 in relapsed or refractory multiple myeloma. N Engl J Med . 2019;380: 1726-1737.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref77)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0121",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n78. [Fernandez de Larrea C, Kyle RA, Durie BG, et al. Plasma cell leukemia: consensus statement on diagnostic requirements, response criteria and treatment recommendations by the International Myeloma Working Group. Leukemia . 2013;27:780-791.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref78)\n79. [Gavriatopoulou M, Musto P, Caers J, et al. European Myeloma Network recommendations on diagnosis and management of patients with rare plasma cell dyscrasias. Leukemia . 2018;32:1883-1898.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref79)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0122",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n80. [Musto P, Simeon V, Martorelli MC, et al. Lenalidomide and low-dose dexamethasone for newly diagnosed primary plasma cell leukemia. Leukemia . 2014;28:222-225.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref80)\n81. [Royer B, Minvielle S, Diouf M, et al. Bortezomib, doxorubicin, cyclophosphamide, dexamethasone induction followed by stem cell transplantation for primary plasma cell leukemia: a prospective phase II study of the Intergroupe Francophone du Myelome. J Clin Oncol . 2016;34:2125-2132.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref81)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0123",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n82. [Van De Donk NWCJ, van der Holt B, Schjesvold FH, et al. Treatment of primary plasma cell leukemia with carfilzomib and lenalidomide-based therapy: results of the first interim analysis of the phase 2 EMN12/HOVON129 study. Blood . 2019;134(suppl_1): 693.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref82)\n83. [Dhakal B, Patel S, Girnius S, et al. Hematopoietic cell transplantation utilization and outcomes for primary plasma cell leukemia in the current era. Leukemia . 2020;34:3338-3347.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref83)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0124",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n84. [Dimopoulos MA, Hamilos G. Solitary bone plasmacytoma and extramedullary plasmacytoma. Curr Treat Options Oncol . 2002;3:255259.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref84)\n85. [Caers J, Garderet L, Kortum KM, et al. European Myeloma Network recommendations on tools for the diagnosis and monitoring of multiple myeloma: what to use and when. Haematologica . 2018;103:17721784.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref85)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0125",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n86. [Paiva B, Chandia M, Vidriales MB, et al. Multiparameter flow cytometry for staging of solitary bone plasmacytoma: new criteria for risk of progression to myeloma. Blood . 2014;124:1300-1303.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref86)\n87. [Dimopoulos MA, Hillengass J, Usmani S, et al. Role of magnetic resonance imaging in the management of patients with multiple myeloma: a consensus statement. J Clin Oncol . 2015;33:657-664.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref87)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0126",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n88. [Tsang RW, Campbell BA, Goda JS, et al. Radiation therapy for solitary plasmacytoma and multiple myeloma: guidelines from the International Lymphoma Radiation Oncology Group. Int J Radiat Oncol Biol Phys . 2018;101:794-808.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref88)\n89. [Dykewicz CA, Centers for Disease Control and Prevention, Infectious Diseases Society of America, American Society of Blood and Marrow Transplantation. Summary of the guidelines for preventing opportunistic infections among hematopoietic stem cell transplant recipients. Clin Infect Dis . 2001;33:139-144 (Adapted from: Gross PA, Barrett TL, Dellinger EP et al. Purpose of quality standards for infectious diseases. Clin Infect Dis . 1994;18:421).](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref89)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0127",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nREFERENCES\n90. [Alonso R, Cedena MT, Wong S, et al. Prolonged lenalidomide maintenance therapy improves the depth of response in multiple myeloma. Blood Adv . 2020;4:2163-2171.](http://refhub.elsevier.com/S0923-7534(20)43169-2/sref90)",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "REFERENCES"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0128",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nUpdate 1 of 2 Annals of Oncology\nVolume 33, Issue 1, January 2022, Page 117\nDOI: https://doi.org/10.1016/j.annonc.2021.10.001",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Update 1 of 2 Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0129",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nCorrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up '\n[Ann Oncol 2021; 32(3): 309-322]\nM. A. Dimopoulos 1 , P. Moreau 2 , E. Terpos 1 , M. V. Mateos 3 , S. Zweegman 4 , G. Cook 5 , M. Delforge 6 , R. Hájek 7 , F. Schjesvold 8,9 , M. Cavo 10 , H. Goldschmidt 11 , T. Facon 12 , H. Einsele 13 , M. Boccadoro 14 , J. San-Miguel 15 , P. Sonneveld 16 & U. Mey 17 , on behalf of the EHA Guidelines Committee ESMO Guidelines Committee *",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up '"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0130",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nCorrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up '\n1 Department of Clinical Therapeutics, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece; 2 Department of Hematology, University Hospital Hôtel-Dieu, Nantes, France; 3 University Hospital of Salamanca, IBSAL, Cancer Research Center, Salamanca, Spain; 4 Department of Hematology, Amsterdam UMC, Vrije Universiteit Amsterdam, Cancer Center Amsterdam, Amsterdam, Netherlands; 5 Leeds Cancer Centre and University of Leeds, Leeds, UK; 6 Department of Hematology, University Hospital Leuven, Leuven, Belgium; 7 Faculty of Medicine, University Hospital Ostrava, Ostrava, Czech Republic; 8 Oslo Myeloma Center, Oslo University Hospital, Oslo; 9 KG Jebsen Center for B Cell Malignancies, University of Oslo, Oslo, Norway; 10 Seràgnoli Institute of Hematology, Bologna University School of Medicine, Bologna, Italy; 11 University Hospital Heidelberg, Internal Medicine V and National Center for Tumor Diseases (NCT), Heidelberg, Germany; 12 Hôpital Claude Huriez, Lille University Hospital, Lille, France;",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up '"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0131",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nCorrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up '\n13 Department of Internal Medicine II, University Hospital Wurzburg, Wurzburg, Germany; 14 Division of Hematology, University of Torino, AOU Città della Salute e della Scienza di Torino, Torino, Italy; 15 Clinica Universidad de Navarra, CIMA, IDISNA, CIBERONC, Pamplona, Spain; 16 Erasmus Medical Center Cancer Institute, Rotterdam, Netherlands; and 17 Department of Oncology and Hematology, Kantonsspital Graubünden, Chur, Switzerland\nThe EHA Executive Office and ESMO Guidelines Committee would like to publish a correction to the article section entitled TREATMENT OF RELAPSED/REFRACTORY PATIENTS, Patients who have received one prior line of therapy and the footnote to Figure 3.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up '"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0132",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nOriginal text:\nVenetoclax is a selective Bcl-2 inhibitor that promotes MM cell apoptosis. The phase III BELLINI trial evaluated the combination of venetoclax with Vd (VenVd) compared with Vd among RRMM patients, who had received 1-3 prior lines of therapy and were PI-sensitive. A significant PFS benefit was reported with VenVd among patients with t(11;14) (HR 0.10; P ¼ 0.003) and those with high BCL2 expression (HR 0.26; P < 0.001) but no OS difference was shown in this population. On the contrary, Vd was superior to VenVd in terms of OS among patients without t(11;14) and low BCL2 (HR 3.13; P ¼ 0.019). 67 Therefore, VenVd is an option only for patients with t(11;14) or high BCL2 levels who have failed lenalidomide and are sensitive to PI. VenVd is awaiting EMA approval.\nThe authors have revised the text as follows:",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Original text:"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0133",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nOriginal text:\nVenetoclax is a selective Bcl-2 inhibitor that promotes MM cell apoptosis. The phase III BELLINI trial evaluated the combination of venetoclax with Vd (VenVd) compared with Vd among RRMM patients, who had received 1-3 prior lines of therapy and were PI sensitive. A significant PFS benefit was reported with VenVd among patients with t(11;14) (HR ¼ 0.11; P ¼ 0.004) and those with high BCL2 gene expression (HR ¼ 0.24; P < 0.0001) but no OS difference was shown in this population. On the contrary, Vd was superior to VenVd in terms of OS among patients without t(11;14) and low BCL2 gene expression (HR ¼ 3.04; P ¼ 0.022). 67 Therefore, VenVd is an option only for patients with t(11;14) who have failed lenalidomide and are sensitive to PI. Prospective clinical trials are needed to confirm the BELLINI findings in patients with RRMM with high BCL2 gene expression.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Original text:"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0134",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nOriginal text:\nFurthermore, antibiotic prophylaxis is recommended for all patients receiving VenVd. Venetoclax is not currently licensed for treatment of MM.\nThe authors have revised reference 67 with:\n67. Kumar S, Harrison S, Cavo M, et al. Venetoclax or placebo in combination with bortezomib and dexamethasone in patients with relapsed or refractory multiple myeloma (BELLINI): a randomised, double-blind, multicentre, phase 3 trial. Lancet Oncol. 2020 (12):1630-1642.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Original text:"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0135",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nFigure 3 .\nOriginal footnote : For patients with t(11;14) or high BCL2\nRevised footnote :\nb b levels. b b For patients with t(11;14).\nDOI of original article: https://doi.org/10.1016/j.annonc.2020.11.014\n```\n* Correspondence to: EHA Executive Of fi ce/EHA Guidelines Committee E-mail: guidelines@ehaweb.org (EHA Guidelines Committee). *ESMO Guidelines Committee\n```\nE-mail: clinicalguidelines@esmo.org (ESMO Guidelines Committee).\n0923-7534/© 2021 The Author(s). Published by Elsevier Ltd on behalf of European Society for Medical Oncology and published by Wolters Kluwer Health Inc. on behalf of European Hematology Association. All rights reserved.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Figure 3 ."
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0136",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nUpdate 2 of 2 Annals of Oncology\nVolume 33, Issue 9, September 2022, Page 988\nDOI: https://doi.org/10.1016/j.annonc.2022.05.004",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Update 2 of 2 Annals of Oncology"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0137",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nCorrigendum to ' Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up ''\n[Ann Oncol Volume 33, Issue 1, January 2022, Page 117]\nM. A. Dimopoulos 1 , P. Moreau 2 , E. Terpos 1 , M. V. Mateos 3 , S. Zweegman 4 , G. Cook 5 , M. Delforge 6 , R. Hájek 7 , F. Schjesvold 8,9 , M. Cavo 10,11 , H. Goldschmidt 12 , T. Facon 13 , H. Einsele 14 , M. Boccadoro 15 , J. San-Miguel 16 , P. Sonneveld 17 & U. Mey 18 , on behalf of the EHA Guidelines Committee ESMO Guidelines Committee *",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Corrigendum to ' Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up ''"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0138",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nCorrigendum to ' Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up ''\n1 Department of Clinical Therapeutics, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece; 2 Department of Hematology, University Hospital Hôtel-Dieu, Nantes, France; 3 University Hospital of Salamanca, IBSAL, Cancer Research Center, Salamanca, Spain; 4 Department of Hematology, Amsterdam, UMC, Vrije Universiteit Amsterdam, Cancer Center Amsterdam, Amsterdam, Netherlands; 5 Leeds Cancer Centre and University of Leeds, Leeds, UK; 6 Department of Hematology, University Hospital Leuven, Leuven, Belgium; 7 Faculty of Medicine, University Hospital Ostrava, Ostrava, Czech Republic; 8 Oslo Myeloma Center, Oslo, University Hospital, Oslo; 9 KG Jebsen Center for B Cell Malignancies, University of Oslo, Oslo, Norway; 10 IRCCS Azienda Ospedaliero-Universitaria di Bologna, Istituto di Ematologia ' Seràgnoli ' , Bologna, Italy;",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Corrigendum to ' Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up ''"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0139",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nCorrigendum to ' Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up ''\n11 Dipartimento di Medicina Specialistica, Diagnostica e Sperimentale, Università di Bologna, Bologna, Italy; 12 University Hospital Heidelberg, Internal Medicine V and National Center for Tumor Diseases (NCT), Heidelberg, Germany; 13 Hôpital Claude Huriez, Lille University Hospital, Lille, France; 14 Department of Internal Medicine II, University Hospital Wurzburg, Wurzburg, Germany; 15 Division of Hematology, University of Torino, AOU Città della Salute e della Scienza di Torino, Torino, Italy; 16 Clinica Universidad de Navarra, CIMA, IDISNA, CIBERONC, Pamplona, Spain; 17 Erasmus Medical Center Cancer Institute, Rotterdam, Netherlands; 18 Department of Oncology and Hematology, Kantonsspital Graubünden, Chur, Switzerland\nThe authors regret that affiliations for Dr Michele Cavo were published incorrectly in the original paper. Please refer to the updated affiliations above.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Corrigendum to ' Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up ''"
+    ]
+  },
+  {
+    "id": "esmo_mm_guideline_0140",
+    "text": "ESMO Clinical Practice Guideline – multiple myeloma\nCorrigendum to ' Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up ''\nThe authors would like to apologise for any inconvenience caused.\nDOI of original article: https://doi.org/10.1016/j.annonc.2021.10.001\n* Correspondence to : EHA Executive Of fi ce/EHA Guidelines Committee - Koninginnegracht 12b, 2514 AA The Hague, Netherlands\nE-mail: guidelines@ehaweb.org (EHA Guidelines Committee).\n0923-7534/© 2021 The Author(s). published by Elsevier Ltd on behalf of European Society for Medical Oncology and published by Wolters Kluwer Health Inc. on behalf of European Hematology Association. All rights reserved.",
+    "source_document": "esmo_mm_guideline",
+    "headings": [
+      "Corrigendum to ' Corrigendum to ' Multiple myeloma: EHA-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up ''"
+    ]
+  }
+]
